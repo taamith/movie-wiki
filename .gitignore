@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+bin/
+obj/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS
+.DS_Store
+Thumbs.db
+
+# .NET
+*.nupkg
+project.lock.json
+*.nuget.props
+*.nuget.targets
+/packages/
+
+# User secrets & local config (contain connection strings and JWT secrets)
+secrets.json
+appsettings.Development.json
+
+# Logs
+logs/
+*.log
