@@ -40,3 +40,6 @@ appsettings.Development.json
 # Logs
 logs/
 *.log
+
+# Claude Code
+.claude/
